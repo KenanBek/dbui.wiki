@@ -4,7 +4,13 @@ The very first version of `dbui` used the following cask:
 brew tap kenanbek/dbui https://github.com/KenanBek/dbui
 ```
 
-But it turns out that cask URL is case-sensitive, hence `https://github.com/KenanBek/dbui != https://github.com/kenanbek/dbui`.
+Now it is changed to `https://github.com/KenanBek/dbui` (KenanBek -> kenanbek).
+
+But it turns out that the cask's URL is case-sensitive, hence
+
+```shell script
+https://github.com/KenanBek/dbui != https://github.com/kenanbek/dbui
+```
 
 And this prevents upgrade to the new versions.
 
