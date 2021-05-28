@@ -4,7 +4,7 @@ The very first version of `dbui` used the following cask:
 brew tap kenanbek/dbui https://github.com/KenanBek/dbui
 ```
 
-Now it is changed to `https://github.com/KenanBek/dbui` (KenanBek -> kenanbek).
+Now it is changed to `https://github.com/kenanbek/dbui` (KenanBek -> kenanbek).
 
 But it turns out that the cask's URL is case-sensitive, hence
 
