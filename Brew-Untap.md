@@ -23,7 +23,7 @@ brew uninstall dbui
 And then, untap `kenanbek/dbui`:
 
 ```shell script
-brew untap kenanbek/tap
+brew untap kenanbek/dbui
 ```
 
 After this is done, try to tap and install with the most recent version:
